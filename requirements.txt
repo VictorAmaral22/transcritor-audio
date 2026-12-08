@@ -1,0 +1,5 @@
+faster-whisper>=1.1.0
+# a versão 19 do PyAV é incompatível com o faster-whisper atual
+av>=12,<19
+# separação de locutores (--locutores)
+sherpa-onnx>=1.10
